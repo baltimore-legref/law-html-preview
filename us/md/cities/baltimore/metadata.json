@@ -1,21 +1,21 @@
 {
   "meta": {
     "build": {
-      "build-date": "2026-12-04",
-      "ci-build-number": "1.0.153",
+      "build-date": "2026-12-09",
+      "ci-build-number": "1.0.154",
       "ci-project": "baltimore-legref/law-xml",
       "codified-date": "2029-01-01",
       "platform": {
         "reproducible": "false",
-        "version": "2.24.1"
+        "version": "2.24.3"
       },
       "repositories": [
         {
-          "commit": "251b1736dc1d7db78db4a48c093cf4d83b1ae742",
+          "commit": "2c6dc8ce0b0835586e81577e0bd42d8b0d3a89f0",
           "name": "baltimore-legref/law-xml"
         },
         {
-          "commit": "2f894fd441ff920089aed371ac623e8a522e0ba1",
+          "commit": "20a055b451bf2dff91c23df83c1d250e87df8f4c",
           "name": "baltimore-legref/law-xml-codified-preview"
         }
       ],
